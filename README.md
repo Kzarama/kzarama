@@ -1,75 +1,46 @@
-<h1><img src=".images/wolf.png" width="50px"/>Kevin Zarama - kzarama</h1>
+🛠️ Tech Stack
+Backend & Programming
 
-<img align='right' src=".images/octocat.gif" width="250">
-
-Systems and Software Engineering, student of data science master's ICESI University and software developer at Pragma.
-
----
-
-- Working in Pragma.
-- Learning web development.
-- Apasionate for learning and develop.
-- I’m looking to collaborate on all type of projeccts.
-- Ask me about.
-
-## Visitor Count
-
-![Visitor Count](https://profile-counter.glitch.me/kzarama/count.svg)
-
----
-
-## Skills
-
-<div align=center>
-<img width=50px height=50px src=".images/python.png" alt="python" />
-<img width=50px height=50px src=".images/django.png" alt="django" />
-<img width=50px height=50px src=".images/flask.png" alt="flask" />
-<img width=50px height=50px src=".images/r.png" alt="r" />
-<img width=50px height=50px src=".images/go.png" alt="go" />
-<img width=50px height=50px src=".images/java.png" alt="java" />
-<img width=50px height=50px src=".images/csharp.png" alt="csharp" />
-<img width=50px height=50px src=".images/c++.png" alt="c++" />
-<img width=50px height=50px src=".images/sql.png" alt="sql" />
-<img width=50px height=50px src=".images/git.png" alt="git" />
-<img width=50px height=50px src=".images/docker.png" alt="docker" />
-</div>
-<div align=center>
-<img width=50px height=50px src=".images/vue.png" alt="vue" />
-<img width=50px height=50px src=".images/angular.png" alt="angular" />
-<img width=50px height=50px src=".images/react.png" alt="react" />
-<img width=50px height=50px src=".images/typescript.png" alt="typescript" />
-<img width=50px height=50px src=".images/javascript.png" alt="javascript" />
-<img width=50px height=50px src=".images/html.png" alt="html" />
-<img width=50px height=50px src=".images/css.png" alt="css" />
-<img width=50px height=50px src=".images/heroku.png" alt="heroku" />
-<img width=50px height=50px src=".images/aws.png" alt="aws" />
-<img width=50px height=50px src=".images/linux.png" alt="linux" />
-<img width=50px height=50px src=".images/arduino.png" alt="arduino" />
+<div align="center">
+<img src="images/python.png" width="45" alt="Python" />
+<img src="images/django.png" width="45" alt="Django" />
+<img src="images/flask.png" width="45" alt="Flask" />
+<img src="images/go.png" width="45" alt="Go" />
+<img src="images/java.png" width="45" alt="Java" />
+<img src="images/csharp.png" width="45" alt="C#" />
+<img src="images/c++.png" width="45" alt="C++" />
+<img src="images/r.png" width="45" alt="R" />
 </div>
 
-<br />
-<br />
+Frontend & Mobile Development
 
-<div align=center>
-
-![kzarama's GitHub stats](https://github-readme-stats.vercel.app/api?username=kzarama&show_icons=true&include_all_commits=true&count_private=true&theme=chartreuse-dark)
-
-<br />
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kzarama&theme=chartreuse-dark&layout=compact)
-
+<div align="center">
+<img src="images/vue.png" width="45" alt="Vue.js" />
+<img src="images/angular.png" width="45" alt="Angular" />
+<img src="images/react.png" width="45" alt="React" />
+<img src="images/react-native.png" width="45" alt="React Native" />
+<img src="images/nextjs.png" width="45" alt="Next.js" />
+<img src="images/flutter.png" width="45" alt="Flutter" />
+<img src="images/typescript.png" width="45" alt="TypeScript" />
+<img src="images/javascript.png" width="45" alt="JavaScript" />
+<img src="images/html.png" width="45" alt="HTML5" />
+<img src="images/css.png" width="45" alt="CSS3" />
 </div>
 
-<br />
+Platforms & Low-Code Development
 
----
+<div align="center">
+<img src="images/appian.png" width="45" alt="Appian" />
+</div>
 
-## Contact
+Databases, DevOps & Tools
 
-<div align=center>
-
-<a href="https://www.linkedin.com/in/kevin-zarama/"><img src=".images/linkedin.png" alt="linkedin" width="95px" /></a>
-<a href="https://www.facebook.com/people/Kevin-Zarama/100005800039156"><img src=".images/facebook.png" alt="facebook" width="130px" /></a>
-<a href="mailto:zaramaluna1999@hotmail.com"><img src=".images/outlook.png" alt="outlook" width="100px" /></a>
-
+<div align="center">
+<img src="images/sql.png" width="45" alt="SQL" />
+<img src="images/git.png" width="45" alt="Git" />
+<img src="images/docker.png" width="45" alt="Docker" />
+<img src="images/aws.png" width="45" alt="AWS" />
+<img src="images/heroku.png" width="45" alt="Heroku" />
+<img src="images/linux.png" width="45" alt="Linux" />
+<img src="images/arduino.png" width="45" alt="Arduino" />
 </div>
